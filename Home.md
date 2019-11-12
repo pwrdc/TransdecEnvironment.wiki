@@ -1,6 +1,10 @@
 # Welcome to the TransdecEnvironment wiki!
 
-## TransdecEnvironment is simulation for AUV on Unity 2019.2.9f1 + UnityML Agents v.7.
+## TransdecEnvironment is simulation for AUV 
+
+Based on:
+- Unity 2019.2.9f1
+- UnityML Agents v.7.
 
 It is build for taking part in underwater comptetitions like Robosub, AUVSI, ERL.
 
